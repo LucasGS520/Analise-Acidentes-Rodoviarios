@@ -1,0 +1,17 @@
+# Segredos
+.env
+
+# Ambiente local, gerado pelo plugin `data`
+.venv/
+.runtime/
+
+# Jupyter / Python
+.ipynb_checkpoints/
+.jupyter/
+.jupyter_ystore.db*
+__pycache__/
+*.pyc
+
+# Base tratada: grande, recriada pelo notebooks/02-wrangling.ipynb (ver dados/README.md)
+dados/*.csv
+dados/*.csv.tmp
